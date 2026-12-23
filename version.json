@@ -1,1 +1,1 @@
-{"versionCode": 76, "versionName": "1.3.10", "apk": "CallSchedule-76.apk", "sha256": "fd845c695edc345ce0b49973c702d360bd111fcb4946cdeb3ff641b0412ff5ce", "size": 36185786, "notes": "문서 1.3.10 변경 기록"}
+{"versionCode": 76, "versionName": "1.3.10", "apk": "CallSchedule-76.apk", "sha256": "fd845c695edc345ce0b49973c702d360bd111fcb4946cdeb3ff641b0412ff5ce", "size": 36185786, "notes": "첫 통화를 지워도 뒤 통화에서 이어진 약속은 캘린더에 그대로 남아요"}
